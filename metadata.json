@@ -1,0 +1,6 @@
+{
+  "name": "Truly, Yours",
+  "description": "A visually immersive digital productivity sanctuary with priority planners, Pomodoro timer blocks, habit trackers, and a customizable companion mascot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
